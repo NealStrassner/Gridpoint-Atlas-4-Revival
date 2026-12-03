@@ -1,0 +1,15 @@
+W95FA font - bundled with Grid Point Atlas 4 Revival
+====================================================
+
+W95FA is a free, open-source recreation of the classic Windows 95 UI font
+"MS Sans Serif", created by Alina Sava. It is bundled as the fallback UI font
+for macOS and Linux, which do not ship Microsoft's font.
+
+  Font:     W95FA (w95fa.woff2)
+  Author:   Alina Sava
+  Source:   https://fontsarena.com/w95fa-by-alina-sava/
+  Licence:  SIL Open Font License v1.1 (see OFL.txt in this folder)
+
+The font is embedded in Modern-Rebuild/GridpointAtlas-Modern.html; this folder
+keeps a copy of the font file and its licence for attribution. The SIL Open Font
+License permits this bundling and redistribution.

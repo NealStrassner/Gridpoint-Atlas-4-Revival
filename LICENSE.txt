@@ -1,0 +1,44 @@
+GRIDPOINT ATLAS 4 - REVIVAL EDITION
+LICENSE  (plain language)
+===================================
+
+Copyright (c) 2026 Neal Strassner.
+
+This license covers the "Revival" work by Neal Strassner: the modern rebuild
+(GridpointAtlas-Modern.html), the portable math engine and Python code, the
+launchers, the documentation, and the other new contributions in this project.
+
+It does NOT cover the original Gridpoint Atlas 4.0 program and its manual, help
+pages, icons, and program data, which remain the property of their original
+creators (Quark Enterprises Ltd. and Wavepoint Studios). See NOTICE.txt for the
+copyright and licensing of every original and third-party component bundled here.
+
+
+YOU MAY, FREE OF CHARGE:
+  * Use this program for personal, home, hobby, educational, or research
+    purposes.
+  * Copy it and share it with others - AS LONG AS you keep this LICENSE file,
+    the NOTICE file, and the in-program credits intact, AND you include a
+    visible link to the original source:
+
+        https://github.com/NealStrassner/Gridpoint-Atlas-4-Revival
+
+    (so people can always find the latest version and where it came from).
+  * Modify it for your own non-commercial use.
+
+YOU MAY NOT:
+  * Sell it, charge money for it, put it behind a paywall, or use it or any
+    part of it for any commercial purpose.
+  * Remove or alter the attribution to Neal Strassner or to the original
+    authors (Bruce Cathie / Quark Enterprises Ltd. / Wavepoint Studios).
+
+NO WARRANTY:
+  This software is provided "AS IS", without warranty of any kind, express or
+  implied. In no event shall the author be liable for any claim, damages, or
+  other liability arising from the use of this software.
+
+  -------------------------------------------------------------------------
+  Revival work (c) 2026 Neal Strassner.
+  Original Gridpoint Atlas(R) 4.0 (c) 1993-2011 Quark Enterprises Ltd. &
+  Wavepoint(R) Studios - preserved here in tribute; see NOTICE.txt.
+  -------------------------------------------------------------------------

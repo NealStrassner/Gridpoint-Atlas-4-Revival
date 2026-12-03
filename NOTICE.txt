@@ -1,0 +1,55 @@
+GRIDPOINT ATLAS 4 - REVIVAL EDITION
+NOTICE  -  credits & third-party components
+===========================================
+
+This is a preservation / tribute revival of Bruce Cathie's Gridpoint Atlas 4.0,
+rebuilt to run on modern computers (Windows, macOS, Linux). It bundles several
+works by other people; this file credits them and states their terms.
+
+
+ORIGINAL PROGRAM  (preserved - not authored by this project)
+------------------------------------------------------------
+  Gridpoint Atlas(R) 4.0
+  (c) 1993-2011  Quark Enterprises Ltd. & Wavepoint(R) Studios
+  Created by Bruce L. Cathie (1930-2013), Auckland, New Zealand.
+
+  The original program's manual (PDF), help pages
+  (program\Modern-Rebuild\help_data.js) and toolbar icons are the work of the
+  above authors and are included here for preservation and faithful
+  reproduction only. To the best of
+  our knowledge the authors are deceased and both companies have ceased
+  operating. This project claims no ownership of that original material and
+  makes no commercial use of it. (The original authors' contact details in the
+  reproduced help have been partly redacted; see the "Contact Information" help
+  page.)
+
+
+MAP DATA  (public domain)
+-------------------------
+  The world map is the Digital Chart of the World (DCW) / VMAP Level 0, a product
+  of the U.S. National Imagery and Mapping Agency (NIMA / Defense Mapping Agency).
+  The detailed U.S. layers (place names, boundaries, roads, hydrography, etc.) are
+  derived from U.S. Government public-domain sources - e.g. USGS GNIS geographic
+  names and U.S. Census / TIGER boundaries. As works of the U.S. Government these
+  data are in the PUBLIC DOMAIN (distribution unlimited); no licence is required to
+  include or redistribute them.
+
+  No ESRI or other proprietary/commercial map data is included (verified: the map
+  files contain no ESRI, "Environmental Systems", ArcInfo, or copyright strings).
+
+
+BUNDLED SOFTWARE COMPONENTS
+---------------------------
+  * Python (program\python-embed\) - (c) Python Software Foundation, PSF License.
+        See program\python-embed\LICENSE.txt.
+  * W95FA font (program\Modern-Rebuild\fonts\) - (c) Alina Sava, SIL Open Font
+        License 1.1. See program\Modern-Rebuild\fonts\OFL.txt.
+
+
+THIS REVIVAL
+------------
+  The revival work (the modern rebuild, portable math engine, launchers, and
+  documentation) is (c) 2026 Neal Strassner and is licensed for non-commercial
+  use - see LICENSE.txt.
+
+  Source & latest version:  https://github.com/NealStrassner/Gridpoint-Atlas-4-Revival

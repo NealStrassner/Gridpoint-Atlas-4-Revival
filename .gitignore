@@ -1,0 +1,9 @@
+# never commit machine-specific or generated files
+__pycache__/
+*.pyc
+*.lnk
+Thumbs.db
+desktop.ini
+.DS_Store
+# unpacked map data is rebuilt from original-files on first run
+program/Modern-Rebuild/original-files/map-libraries/
