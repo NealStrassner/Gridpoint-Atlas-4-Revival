@@ -10,11 +10,10 @@ This Revival runs it again on Windows, Mac and Linux, with no key. Every calcula
 digits as the original program, except where the original was wrong (listed
 [below](#how-it-differs-from-the-original)). It is free.
 
-**[See the proof](proof/Original-vs-Revival.html):** every calculation window opened in the real
-Gridpoint Atlas 4.0 and in the Revival with the same inputs, side by side (168 screenshots), plus
-the grid lines in Google Earth at 18 sites from the worldgrid.net posts. To view it, open the link,
-press the download button at the top right of the file, and open the downloaded file in your web
-browser.
+**[See the proof](https://nealstrassner.github.io/Gridpoint-Atlas-4-Revival/proof.html):** every
+calculation window opened in the real Gridpoint Atlas 4.0 and in the Revival with the same inputs,
+side by side (168 screenshots), plus the grid lines in Google Earth at 18 sites from the
+worldgrid.net posts.
 
 ## Download and run
 
